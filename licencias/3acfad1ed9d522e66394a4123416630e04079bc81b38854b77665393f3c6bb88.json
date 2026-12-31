@@ -4,7 +4,9 @@
     "usuario": "cliente04",
     "activa": true,
     "vence": "2027-01-01",
-    "equipos": []
+    "equipos": [
+      "0d677e873dbc"
+    ]
   },
-  "firma": "37011a9236dfbe3c5a857874157549296b8a59016b89e9ce8cfbef8765298e8a7fdd53a229eab5f7b3a2593fe489cc698738460c22951efa134de3c585764c0e"
+  "firma": "81b89ab0e4d81f75d342e3f7fc5fe1a2464faf2b5b1eab3d0f2432c49b87502c884fa2ff39393f1d10f526a8281a07dd2c476d1d3a806e13dc885e55a1c8ce0a"
 }
