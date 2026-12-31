@@ -2,8 +2,8 @@
   "datos": {
     "id": "7ea47ca3ebda1630c93c7c5c68666ff785e045266846fb807c2124fe197c011a",
     "usuario": "cliente01",
-    "activa": true,
+    "activa": false,
     "vence": "2027-01-29"
   },
-  "firma": "5272a5165123f8671a62ed653c21f7d4cca65a96bbce4ae2a9a5550b7c43375f1480e1c9aa50e4d47409bbb7819a54d6dd0693637fa8d88b818ca089eca9a70f"
+  "firma": "f68474293e91f57944280468c3899bd6a9c2a5c42379a9108c00aa85bb811e5906f3d908b68c1c0424015a6755c649555fe3336becd44c99fca9d4b684ca8e0a"
 }
