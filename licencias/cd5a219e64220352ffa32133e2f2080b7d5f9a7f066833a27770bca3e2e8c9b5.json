@@ -4,7 +4,9 @@
     "usuario": "cliente03",
     "activa": true,
     "vence": "lifetime",
-    "equipos": []
+    "equipos": [
+      "0d677e873dbc"
+    ]
   },
-  "firma": "4ada856bad1028fdd0c432fdf72c10f633ff9421ebf8e51b1a3fa2341ca1ddbaa641ab527cd88275fc7294c7b31c1726d366dd8f81a1c19ac69ae3900aebc40f"
+  "firma": "3c80a352c8cd8d56e7d269e3fd023206afb61bc10e523300c1e5dfb569700ddd6bb803b9bff0259101e13be34a6db110c0a3b5910d0936e9155c5349fd300a08"
 }
