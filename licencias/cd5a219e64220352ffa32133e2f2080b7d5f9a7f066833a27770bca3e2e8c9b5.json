@@ -1,0 +1,10 @@
+{
+  "datos": {
+    "id": "cd5a219e64220352ffa32133e2f2080b7d5f9a7f066833a27770bca3e2e8c9b5",
+    "usuario": "cliente03",
+    "activa": true,
+    "vence": "lifetime",
+    "equipos": []
+  },
+  "firma": "4ada856bad1028fdd0c432fdf72c10f633ff9421ebf8e51b1a3fa2341ca1ddbaa641ab527cd88275fc7294c7b31c1726d366dd8f81a1c19ac69ae3900aebc40f"
+}
