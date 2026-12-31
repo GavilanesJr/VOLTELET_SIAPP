@@ -1,0 +1,9 @@
+{
+  "datos": {
+    "id": "d163a588f451ce64f32b4ce21b6f29897246ed7837c3d0d0cab837a06fe1b411",
+    "usuario": "cliente02",
+    "activa": true,
+    "vence": "2027-01-14"
+  },
+  "firma": "6348ba478716b1baa5c955ccac8df5c982e94f93c194dbab8de89f35b7e0859337d4996ebfa65ef62f60bc3bb6dbdb87b770a9fb7bc2acd1bdfe6c6cf651010b"
+}
