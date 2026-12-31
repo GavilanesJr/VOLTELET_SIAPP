@@ -1,0 +1,10 @@
+{
+  "datos": {
+    "id": "3acfad1ed9d522e66394a4123416630e04079bc81b38854b77665393f3c6bb88",
+    "usuario": "cliente04",
+    "activa": true,
+    "vence": "2027-01-01",
+    "equipos": []
+  },
+  "firma": "37011a9236dfbe3c5a857874157549296b8a59016b89e9ce8cfbef8765298e8a7fdd53a229eab5f7b3a2593fe489cc698738460c22951efa134de3c585764c0e"
+}
